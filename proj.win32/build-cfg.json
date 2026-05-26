@@ -1,0 +1,12 @@
+{
+    "copy_resources": [
+        {
+            "from": "../Resources",
+            "to": ""
+        },
+        {
+            "from": "../res",
+            "to": "res"
+        }
+    ]
+}
